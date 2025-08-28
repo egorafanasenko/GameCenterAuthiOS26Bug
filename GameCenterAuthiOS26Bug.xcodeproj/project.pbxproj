@@ -1,0 +1,441 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C4528E5B2E60497400645F55 /* GKGameCenterView+iOS.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4528E3A2E60497400645F55 /* GKGameCenterView+iOS.swift */; };
+		C4528E5D2E60497400645F55 /* GKMatchManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4528E512E60497400645F55 /* GKMatchManager.swift */; };
+		C4528E5E2E60497400645F55 /* LoadingViewController+iOS.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4528E3B2E60497400645F55 /* LoadingViewController+iOS.swift */; };
+		C4528E632E60497400645F55 /* Invite.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4528E522E60497400645F55 /* Invite.swift */; };
+		C4528E642E60497400645F55 /* Match.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4528E532E60497400645F55 /* Match.swift */; };
+		C4528E682E60497400645F55 /* GKAuthenticationViewController+iOS.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4528E2F2E60497400645F55 /* GKAuthenticationViewController+iOS.swift */; };
+		C4528E692E60497400645F55 /* OSLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4528E552E60497400645F55 /* OSLog.swift */; };
+		C4528E6B2E60497400645F55 /* UIViewController+Child.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4528E3C2E60497400645F55 /* UIViewController+Child.swift */; };
+		C4528E6D2E60497400645F55 /* GKAuthenticationError.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4528E4F2E60497400645F55 /* GKAuthenticationError.swift */; };
+		C4528E722E60497400645F55 /* GKAuthentication+iOS.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4528E2D2E60497400645F55 /* GKAuthentication+iOS.swift */; };
+		C4528E742E60497400645F55 /* GKAuthenticationView+iOS.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4528E2E2E60497400645F55 /* GKAuthenticationView+iOS.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		C4528E1E2E60494C00645F55 /* GameCenterAuthiOS26Bug.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GameCenterAuthiOS26Bug.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C4528E2D2E60497400645F55 /* GKAuthentication+iOS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GKAuthentication+iOS.swift"; sourceTree = "<group>"; };
+		C4528E2E2E60497400645F55 /* GKAuthenticationView+iOS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GKAuthenticationView+iOS.swift"; sourceTree = "<group>"; };
+		C4528E2F2E60497400645F55 /* GKAuthenticationViewController+iOS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GKAuthenticationViewController+iOS.swift"; sourceTree = "<group>"; };
+		C4528E3A2E60497400645F55 /* GKGameCenterView+iOS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GKGameCenterView+iOS.swift"; sourceTree = "<group>"; };
+		C4528E3B2E60497400645F55 /* LoadingViewController+iOS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LoadingViewController+iOS.swift"; sourceTree = "<group>"; };
+		C4528E3C2E60497400645F55 /* UIViewController+Child.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIViewController+Child.swift"; sourceTree = "<group>"; };
+		C4528E4F2E60497400645F55 /* GKAuthenticationError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GKAuthenticationError.swift; sourceTree = "<group>"; };
+		C4528E512E60497400645F55 /* GKMatchManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GKMatchManager.swift; sourceTree = "<group>"; };
+		C4528E522E60497400645F55 /* Invite.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Invite.swift; sourceTree = "<group>"; };
+		C4528E532E60497400645F55 /* Match.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Match.swift; sourceTree = "<group>"; };
+		C4528E552E60497400645F55 /* OSLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OSLog.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		C4528E202E60494C00645F55 /* GameCenterAuthiOS26Bug */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = GameCenterAuthiOS26Bug;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C4528E1B2E60494C00645F55 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C4528E152E60494B00645F55 = {
+			isa = PBXGroup;
+			children = (
+				C4528E5A2E60497400645F55 /* GameKitUI */,
+				C4528E202E60494C00645F55 /* GameCenterAuthiOS26Bug */,
+				C4528E1F2E60494C00645F55 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C4528E1F2E60494C00645F55 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C4528E1E2E60494C00645F55 /* GameCenterAuthiOS26Bug.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C4528E302E60497400645F55 /* Authentication */ = {
+			isa = PBXGroup;
+			children = (
+				C4528E2D2E60497400645F55 /* GKAuthentication+iOS.swift */,
+				C4528E2E2E60497400645F55 /* GKAuthenticationView+iOS.swift */,
+				C4528E2F2E60497400645F55 /* GKAuthenticationViewController+iOS.swift */,
+			);
+			path = Authentication;
+			sourceTree = "<group>";
+		};
+		C4528E3D2E60497400645F55 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				C4528E302E60497400645F55 /* Authentication */,
+				C4528E3A2E60497400645F55 /* GKGameCenterView+iOS.swift */,
+				C4528E3B2E60497400645F55 /* LoadingViewController+iOS.swift */,
+				C4528E3C2E60497400645F55 /* UIViewController+Child.swift */,
+			);
+			path = iOS;
+			sourceTree = "<group>";
+		};
+		C4528E502E60497400645F55 /* Authentication */ = {
+			isa = PBXGroup;
+			children = (
+				C4528E4F2E60497400645F55 /* GKAuthenticationError.swift */,
+			);
+			path = Authentication;
+			sourceTree = "<group>";
+		};
+		C4528E542E60497400645F55 /* Manager */ = {
+			isa = PBXGroup;
+			children = (
+				C4528E512E60497400645F55 /* GKMatchManager.swift */,
+				C4528E522E60497400645F55 /* Invite.swift */,
+				C4528E532E60497400645F55 /* Match.swift */,
+			);
+			path = Manager;
+			sourceTree = "<group>";
+		};
+		C4528E562E60497400645F55 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				C4528E502E60497400645F55 /* Authentication */,
+				C4528E542E60497400645F55 /* Manager */,
+				C4528E552E60497400645F55 /* OSLog.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		C4528E5A2E60497400645F55 /* GameKitUI */ = {
+			isa = PBXGroup;
+			children = (
+				C4528E3D2E60497400645F55 /* iOS */,
+				C4528E562E60497400645F55 /* Shared */,
+			);
+			path = GameKitUI;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C4528E1D2E60494C00645F55 /* GameCenterAuthiOS26Bug */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C4528E2A2E60494C00645F55 /* Build configuration list for PBXNativeTarget "GameCenterAuthiOS26Bug" */;
+			buildPhases = (
+				C4528E1A2E60494C00645F55 /* Sources */,
+				C4528E1B2E60494C00645F55 /* Frameworks */,
+				C4528E1C2E60494C00645F55 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				C4528E202E60494C00645F55 /* GameCenterAuthiOS26Bug */,
+			);
+			name = GameCenterAuthiOS26Bug;
+			packageProductDependencies = (
+			);
+			productName = GameCenterAuthiOS26Bug;
+			productReference = C4528E1E2E60494C00645F55 /* GameCenterAuthiOS26Bug.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C4528E162E60494B00645F55 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					C4528E1D2E60494C00645F55 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+				};
+			};
+			buildConfigurationList = C4528E192E60494B00645F55 /* Build configuration list for PBXProject "GameCenterAuthiOS26Bug" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C4528E152E60494B00645F55;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C4528E1F2E60494C00645F55 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C4528E1D2E60494C00645F55 /* GameCenterAuthiOS26Bug */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C4528E1C2E60494C00645F55 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C4528E1A2E60494C00645F55 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C4528E5B2E60497400645F55 /* GKGameCenterView+iOS.swift in Sources */,
+				C4528E5D2E60497400645F55 /* GKMatchManager.swift in Sources */,
+				C4528E5E2E60497400645F55 /* LoadingViewController+iOS.swift in Sources */,
+				C4528E632E60497400645F55 /* Invite.swift in Sources */,
+				C4528E642E60497400645F55 /* Match.swift in Sources */,
+				C4528E682E60497400645F55 /* GKAuthenticationViewController+iOS.swift in Sources */,
+				C4528E692E60497400645F55 /* OSLog.swift in Sources */,
+				C4528E6B2E60497400645F55 /* UIViewController+Child.swift in Sources */,
+				C4528E6D2E60497400645F55 /* GKAuthenticationError.swift in Sources */,
+				C4528E722E60497400645F55 /* GKAuthentication+iOS.swift in Sources */,
+				C4528E742E60497400645F55 /* GKAuthenticationView+iOS.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		C4528E282E60494C00645F55 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = PNDV84J7VD;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C4528E292E60494C00645F55 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = PNDV84J7VD;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		C4528E2B2E60494C00645F55 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = GameCenterAuthiOS26Bug/GameCenterAuthiOS26Bug.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PNDV84J7VD;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = gamecentertest.GameCenterAuthiOS26Bug;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Debug;
+		};
+		C4528E2C2E60494C00645F55 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = GameCenterAuthiOS26Bug/GameCenterAuthiOS26Bug.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = PNDV84J7VD;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = gamecentertest.GameCenterAuthiOS26Bug;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2,7";
+				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C4528E192E60494B00645F55 /* Build configuration list for PBXProject "GameCenterAuthiOS26Bug" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C4528E282E60494C00645F55 /* Debug */,
+				C4528E292E60494C00645F55 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C4528E2A2E60494C00645F55 /* Build configuration list for PBXNativeTarget "GameCenterAuthiOS26Bug" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C4528E2B2E60494C00645F55 /* Debug */,
+				C4528E2C2E60494C00645F55 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C4528E162E60494B00645F55 /* Project object */;
+}
